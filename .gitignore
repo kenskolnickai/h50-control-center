@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+main.py.backup-before-checkpoint
+main.py.working-project1
